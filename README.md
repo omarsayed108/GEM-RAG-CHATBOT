@@ -61,7 +61,6 @@ See [README_ENHANCED.md](README_ENHANCED.md) for detailed docs and [QUICKSTART.m
 
 ## Requirements
 
-- Python 3.9+
 - Cohere API key
 
 **Powered by Omar Elsayed**
