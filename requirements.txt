@@ -1,0 +1,12 @@
+# Grand Egyptian Museum RAG Chatbot - Python 3.9+
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-text-splitters==0.3.4
+langchain-cohere==0.3.8
+langchain-core==0.3.28
+faiss-cpu==1.9.0
+cohere==5.13.4
+streamlit==1.41.1
+python-dotenv==1.0.1
+numpy==1.26.4
+typing-extensions==4.12.2
